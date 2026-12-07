@@ -16,6 +16,11 @@ Maintained by [YORK Instrument – Middle East](https://www.yorkinstrument.ae/),
 | [Hydrogen purity checker (ISO 14687)](calculators/hydrogen-purity-iso-14687.html) | Checks water, oxygen and other impurities against ISO 14687 Grade D for fuel-cell hydrogen | [Open online](https://www.yorkinstrument.ae/tools/hydrogen-purity-iso-14687/) |
 | [Sample line response time](calculators/sample-line-response-time.html) | Transport time and T95 response of a gas sample line from tubing size, length, flow and pressure | [Open online](https://www.yorkinstrument.ae/tools/sample-line-response-time/) |
 | [Moisture and oxygen unit converter](calculators/moisture-oxygen-unit-converter.html) | ppmV, ppmW, mg/m³, mg/Sm³, lb/MMscf and dew point; %, ppm, ppb and partial pressure for oxygen | [Open online](https://www.yorkinstrument.ae/tools/moisture-oxygen-unit-converter/) |
+| [Relative humidity to dew point](calculators/relative-humidity-dew-point.html) | Relative humidity and temperature to dew or frost point, absolute humidity, mixing ratio and ppmV, or RH from a dew point | [Open online](https://www.yorkinstrument.ae/tools/relative-humidity-dew-point/) |
+| [Gas mixing dew point](calculators/gas-mixing-dew-point.html) | Dew point and ppmV of two mixed gas streams, or the wet and dry flows for a target dew point in a flow-divided humidity generator | [Open online](https://www.yorkinstrument.ae/tools/gas-mixing-dew-point/) |
+| [Desiccant dryer water load](calculators/desiccant-dryer-water-load.html) | Water removed by a molecular sieve or alumina dryer in kg/h and kg/day, and the minimum adsorbent per cycle | [Open online](https://www.yorkinstrument.ae/tools/desiccant-dryer-water-load/) |
+| [Span gas dilution](calculators/span-gas-dilution.html) | Span and diluent flows for a target concentration, with dilution ratio, expanded uncertainty and cylinder life, for O₂ and CO₂ analyzer calibration | [Open online](https://www.yorkinstrument.ae/tools/span-gas-dilution/) |
+| [Oxygen depletion in a room](calculators/oxygen-depletion-room.html) | Oxygen level after a nitrogen, argon, CO₂ or liquid nitrogen release, for a one-off spill or a continuous leak with ventilation, and time to 19.5 % O₂ | [Open online](https://www.yorkinstrument.ae/tools/oxygen-depletion-room/) |
 | [Analyzer selector](calculators/analyzer-selector.html) | Five questions to pick a moisture, oxygen or CO₂ analyzer type for an application | [Open online](https://www.yorkinstrument.ae/tools/analyzer-selector/) |
 
 ## Libraries for your own code
@@ -33,6 +38,8 @@ Python: [`python/`](python/) · JavaScript: [`js/`](js/) · Method, reference ta
 ## How to use
 
 Download any `.html` file from the `calculators` folder and open it in a browser. Nothing is installed and no data leaves your computer.
+
+Each file is an offline copy of the online calculator, built from the live page on the date shown in its top banner. If the two ever differ, the online version is the current one.
 
 ## Methods and limits
 
